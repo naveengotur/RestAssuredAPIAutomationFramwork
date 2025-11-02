@@ -1,0 +1,67 @@
+Chapter 3
+ What is serialization and De-serialization in API Testing?
+ Create a POST API Request using POJO's?
+ Validate API Response
+ Create a GET API Response
+ Validate API Response
+ JSON schema validation?
+ 
+ Chapter 4
+ 1. JSON web Token 
+ 2.Create a PUT API Request?
+ verify status code and API Request body.
+ 3.Create a PATCH API Request?
+ verify status code and API response body.
+ 
+ Chapter 5
+ 1.Create a Delete API Request?
+ *Validate API Response
+ 2.How to create TestNG suite file?
+ 3.How to Run project as a Maven Test? 
+ A: In the POM.XML [./suites/filename.xml] run as mvn clean test
+ 4. How to Multiple TestNG suite files?
+ A: In the POM.XML [$suitefilename] run as mvn test -Dsuitefilename="./suites/filename.xml"
+ 5.How to execute API Test from command prompt?
+ 
+ Chapter 6
+ 1.How to configure Log4j for creating logs?
+ 2.How to generate log4j file?
+ 3.How to stack trace information into log file?
+ Ans: [have two ways achieve -> TestngListeners and @AfterMethod]
+ 4.How to write API Request /response to the log4j file?
+ 
+ Chapter 7
+ How to Configure Allure Report?
+ How to Generate Allure Report?
+ Ans:
+ 1.Download Allure zip
+ 2.add the dependency allure testng and allure rest assured
+ 3.Add the Annotation in class 
+ 4.create the testng.xml suite file
+ 5.run in cmd as "mvn test -Dsuitefilename="./file path" ->enter
+ "mvn test -Dsuitefilename="./suites/allurereportapitesting" ->enter
+ after the Build succes
+ 6.Run the cmd for generate the allure report "allure serve"
+ automatically open the report in browser.
+ 
+ chapter 8
+ How to perform Data Driven Testing using JSON file?
+ Ans:Adding the json file for fetching the data from there.. and Create new and xml file to execute TestNG suite.
+  
+ Chapter 9
+ How to perform Data Driven Testing using CSV file?
+ Ans:
+ 
+ Chapter 10
+ How to perform Data Driven Testing using Excel file?
+ Ans:
+ 
+ Chapter 11
+ How to install Jenkins or Configure Jenkins?
+ How to create Jenkins Job?
+ How to schedule Jenkins job using CRON pattern?
+ How to Integrate Allure Report?
+ How to Generate Allure html report in Jenkins?
+  
+ 
+ 

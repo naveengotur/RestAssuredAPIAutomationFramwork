@@ -1,0 +1,24 @@
+package com.restassured_utils;
+
+public class FileNameConstants {
+
+	public static final String BASE_PATH = "./src/test/resources/";
+	
+	public static final String POST_API_REQUEST_BODY = BASE_PATH+"postapirequestbody2.txt";
+
+   public static final String JSON_SCHEMA = BASE_PATH+"expectedjsonschema.txt";
+   
+   public static final String TOKEN_API_REQUEST_BODY = BASE_PATH+"tokenapirequestbody.txt";
+   
+   public static final String PUT_API_REQUEST_BODY = BASE_PATH+"PutAPIRequestBody.txt";
+
+   public static final String PATCH_API_REQUEST_BODY = BASE_PATH+"patchapirequestbody.txt";
+ 
+   public static final String JSON_TEST_DATA = BASE_PATH+"testDatajson.json";
+
+   public static final String CSV_TEST_DATA = BASE_PATH+"testdatacsv.csv";
+
+
+   public static final String EXCEL_TEST_DATA = BASE_PATH+"exceltestdata.xlsx";
+
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="End to End test failed">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="com.restassured_test.Allure_Report_Generation_failed_CH7"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- End to End test failed -->

@@ -1,0 +1,56 @@
+2025-11-02T07:19:29,790 [main] ERROR (RestAssuredListener.java:34) - 
+ Method => POST
+ URI => https://restful-booker.herokuapp.com/booking
+ Request body => {
+  "firstname" : "api testing by",
+  "lastname" : "Testers Talk",
+  "additionalneeds" : "breakfast",
+  "totalprice" : 1000,
+  "depositpaid" : true,
+  "bookingdates" : {
+    "checkin" : "2025-10-02",
+    "checkout" : "2025-10-03"
+  }
+}
+ Response body => {
+    "bookingid": 5000,
+    "booking": {
+        "firstname": "api testing by",
+        "lastname": "Testers Talk",
+        "totalprice": 1000,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-10-02",
+            "checkout": "2025-10-03"
+        },
+        "additionalneeds": "breakfast"
+    }
+}
+2025-11-02T07:19:31,768 [main] ERROR (RestAssuredListener.java:34) - 
+ Method => POST
+ URI => https://restful-booker.herokuapp.com/booking
+ Request body => {
+  "firstname" : "rest assured by",
+  "lastname" : "Testers Talk",
+  "additionalneeds" : "breakfast",
+  "totalprice" : 1001,
+  "depositpaid" : true,
+  "bookingdates" : {
+    "checkin" : "2025-10-02",
+    "checkout" : "2025-10-03"
+  }
+}
+ Response body => {
+    "bookingid": 5024,
+    "booking": {
+        "firstname": "rest assured by",
+        "lastname": "Testers Talk",
+        "totalprice": 1001,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2025-10-02",
+            "checkout": "2025-10-03"
+        },
+        "additionalneeds": "breakfast"
+    }
+}
